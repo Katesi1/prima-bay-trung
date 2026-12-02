@@ -342,16 +342,20 @@
   document.getElementById('openLeadDialog').addEventListener('click',()=>leadDialog.showModal());
   document.getElementById('closeLeadDialog').addEventListener('click',()=>leadDialog.close());
   leadDialog.addEventListener('click',e=>{if(e.target===leadDialog)leadDialog.close()});
-  leadForm.addEventListener('submit',async e=>{
+  leadForm.addEventListener('submit',e=>{
     e.preventDefault();
     const name=document.getElementById('leadName').value.trim();
     const phone=document.getElementById('leadPhone').value.trim();
     if(!name||!phone)return;
-    const message='Tôi muốn nhận thông tin dự án Prima Bay.%0AHọ tên: '+encodeURIComponent(name)+'%0ASố điện thoại: '+encodeURIComponent(phone);
-    const zaloUrl='https://zalo.me/0976982240';
-    try{await navigator.clipboard.writeText('Đăng ký nhận thông tin Prima Bay\\nHọ tên: '+name+'\\nSố điện thoại: '+phone)}catch(_){}
-    window.open(zaloUrl,'_blank','noopener');
-    leadResult.textContent='Đã chuẩn bị thông tin đăng ký. Zalo đã được mở; vui lòng dán nội dung vào khung chat để gửi cho Trung.';
+    const leadText='Đăng ký nhận thông tin Prima Bay\\nHọ tên: '+name+'\\nSố điện thoại: '+phone;
+    const zaloTab=window.open('https://zalo.me/0976982240','_blank');
+    if(zaloTab)zaloTab.opener=null;
+    if(navigator.clipboard?.writeText)navigator.clipboard.writeText(leadText).then(()=>{
+      leadResult.textContent='Đã sao chép thông tin đăng ký và mở Zalo. Bạn chỉ cần dán nội dung vào khung chat để gửi cho Trung.';
+    }).catch(()=>{
+      leadResult.textContent='Zalo đã được mở. Vui lòng gửi họ tên và số điện thoại trong khung chat để Trung tiếp nhận.';
+    });
+    else leadResult.textContent='Zalo đã được mở. Vui lòng gửi họ tên và số điện thoại trong khung chat để Trung tiếp nhận.';
     leadResult.classList.add('show');
   });
 
