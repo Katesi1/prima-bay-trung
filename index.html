@@ -28,6 +28,10 @@
     .contact-band{background:#eae5d9;padding:82px 0}.contact-grid{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}.contact-grid h2{font:500 clamp(34px,5vw,54px)/1.08 "Playfair Display",serif;margin:10px 0 14px}.contact-grid p{color:#687873;max-width:620px}.contact-actions{display:flex;flex-direction:column;gap:10px;min-width:220px}.contact-actions .btn{width:100%}.btn-dark{background:var(--forest);color:white}.btn-zalo{background:#0866ff;color:white}
     footer{background:#0b2526;color:#9fb2aa;padding:34px 0 100px;font-size:11px}.footer-row{display:flex;justify-content:space-between;gap:24px;align-items:center}.footer-brand{font:500 20px "Playfair Display",serif;letter-spacing:.14em;color:#f3e5c5}.footer-note{max-width:620px;text-align:right}
     .mobile-dock{display:none}.lightbox{position:fixed;inset:0;background:#071c1ceF;z-index:50;display:none;align-items:center;justify-content:center;padding:24px}.lightbox.open{display:flex}.lightbox img{max-width:min(1100px,94vw);max-height:85vh;object-fit:contain}.lightbox button{position:absolute;top:18px;right:20px;border:1px solid #ffffff77;background:transparent;color:white;border-radius:50%;width:44px;height:44px;font-size:24px}
+
+    .tour-frame{position:relative;aspect-ratio:16/9;min-height:360px;background:#0a2424;border:1px solid #315655;overflow:hidden}.tour-frame iframe{width:100%;height:100%;position:absolute;inset:0;border:0}.tour-fallback{display:flex;position:absolute;inset:0;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#f5f0e4;text-align:center;padding:24px;background:linear-gradient(135deg,#102f30,#194646)}.tour-fallback b{font:500 42px 'Playfair Display',serif;color:var(--gold)}.tour-note{color:#b8c8c2;font-size:13px;margin-top:14px}.inventory-tools{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:10px;margin:28px 0 18px}.inventory-tools input,.inventory-tools select{width:100%;min-height:48px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:0 14px;border-radius:2px;font:13px 'Be Vietnam Pro',sans-serif}.inventory-summary{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 22px}.inventory-summary span{background:#fff;border:1px solid var(--line);padding:12px 16px;font-size:12px;color:var(--muted)}.inventory-summary b{display:block;font:500 23px 'Playfair Display',serif;color:#a88a53}.inventory-wrap{overflow:auto;border:1px solid var(--line);background:#fff}.inventory-table{width:100%;border-collapse:collapse;min-width:760px;font-size:12px}.inventory-table th{background:var(--forest);color:#fff;text-align:left;font-weight:600;padding:13px 12px;white-space:nowrap}.inventory-table td{padding:12px;border-bottom:1px solid #eee9df;white-space:nowrap}.inventory-table tr:hover td{background:#fbf8f0}.inventory-table .price-cell{font-weight:700;color:#8f713e}.inventory-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:16px 0}.inventory-foot button{border:1px solid var(--forest);background:var(--forest);color:#fff;padding:10px 16px;cursor:pointer}.inventory-foot button:disabled{opacity:.35;cursor:not-allowed}.inventory-foot small,.inventory-disclaimer{color:var(--muted);font-size:12px}.inventory-disclaimer{padding:16px;background:#f0ece2;margin-top:14px}.inventory-empty{padding:24px;text-align:center;color:var(--muted)}
+    @media(max-width:680px){.tour-frame{aspect-ratio:3/4;min-height:420px}.inventory-tools{grid-template-columns:1fr 1fr}.inventory-tools input{grid-column:span 2}.inventory-summary{gap:7px}.inventory-summary span{flex:1;min-width:42%;padding:10px}.inventory-table{font-size:11px}}
+
     @media(max-width:900px){.navlinks{gap:14px}.navlinks a{font-size:10px}.intro-grid,.location-grid,.amenities{gap:34px}.types{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-rows:180px 180px}}
     @media(max-width:680px){.container{width:calc(100% - 36px)}.section{padding:72px 0}.topbar{background:rgba(16,47,48,.94)}.nav{height:66px}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:var(--forest);padding:18px 22px 24px;flex-direction:column;align-items:flex-start;gap:18px}.navlinks.open{display:flex}.navlinks a{font-size:12px}.nav-cta{display:none}.menu{display:block}.hero{height:auto;min-height:780px;min-height:100svh}.hero-content{width:calc(100% - 36px);padding:130px 0 105px}.hero h1{font-size:clamp(47px,13vw,70px)}.hero-desc{font-size:14px}.hero-meta{gap:18px;margin-top:38px}.hero-meta b{font-size:21px}.intro-grid,.location-grid,.amenities,.contact-grid{grid-template-columns:1fr}.intro-photo{max-width:88%;margin:0 auto 12px}.photo-note{right:-18px}.intro-copy h2,.location-copy h2,.amenity-copy h2{font-size:39px}.types{gap:9px}.type-body{padding:14px}.type-body h3{font-size:20px}.type-body p{font-size:11px}.amenity-list{gap:0 12px}.amenity-list div{font-size:11px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:220px 140px 140px}.gallery button:first-child{grid-column:span 2;grid-row:auto}.contact-grid{gap:26px}.contact-actions{min-width:0;flex-direction:row;flex-wrap:wrap}.contact-actions .btn{flex:1;min-width:145px}.footer-row{align-items:flex-start;flex-direction:column}.footer-note{text-align:left}.mobile-dock{display:flex;position:fixed;z-index:25;bottom:0;left:0;right:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:9px;background:#102f30f2;backdrop-filter:blur(10px)}.mobile-dock .btn{flex:1;min-height:45px;padding:0 10px;font-size:12px}.lightbox{padding:12px}}
     @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
@@ -38,7 +42,7 @@
   <div class="container nav">
     <a class="brand" href="#top">PRIMA BAY<small>HA LONG · VIETNAM</small></a>
     <nav class="navlinks" id="navlinks" aria-label="Điều hướng chính">
-      <a href="#tongquan">Tổng quan</a><a href="#vitri">Vị trí</a><a href="#canho">Căn hộ</a><a href="#tienich">Tiện ích</a><a href="#hinhanh">Thư viện</a>
+      <a href="#tongquan">Tổng quan</a><a href="#vitri">Vị trí</a><a href="#canho">Căn hộ</a><a href="#quycan">Quỹ căn</a><a href="#360">Tham quan 360°</a><a href="#tienich">Tiện ích</a><a href="#hinhanh">Thư viện</a>
     </nav>
     <a class="nav-cta" href="#lienhe">NHẬN THÔNG TIN DỰ ÁN</a>
     <button class="menu" id="menu" aria-label="Mở menu" aria-expanded="false">☰</button>
@@ -86,6 +90,16 @@
     </div>
   </section>
 
+
+  <section class="section dark" id="360">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">Trải nghiệm không gian</div><h2>Tham quan Prima Bay với góc nhìn 360°.</h2><p>Kéo để xoay góc nhìn và khám phá không gian dự án. Có thể mở chế độ toàn màn hình để trải nghiệm thuận tiện hơn.</p></div>
+      <div class="tour-frame" id="tourFrame"><div class="tour-fallback"><b>360°</b><span>Đang tải không gian tham quan…</span><a class="btn btn-gold" href="https://primabay360-viewer.vercel.app/" target="_blank" rel="noopener">MỞ TRÌNH XEM 360° ↗</a></div></div>
+      <p class="tour-note">Trình xem 360° được nhúng từ hệ thống tham quan Prima Bay. Nếu trình duyệt chặn khung nhúng, hãy chọn “Mở trình xem 360°”.</p>
+      <div style="margin-top:22px"><a class="btn btn-gold" href="https://primabay360-viewer.vercel.app/" target="_blank" rel="noopener">MỞ 360° TOÀN MÀN HÌNH ↗</a></div>
+    </div>
+  </section>
+
   <section class="section" id="canho">
     <div class="container">
       <div class="section-head"><div class="eyebrow">Không gian căn hộ</div><h2>Một lựa chọn phù hợp cho mỗi nhu cầu.</h2><p>Các dòng căn hộ được giới thiệu đa dạng từ không gian nhỏ gọn đến căn hộ nhiều phòng ngủ. Diện tích, thiết kế và tình trạng quỹ căn cần được xác nhận theo bảng hàng tại thời điểm tư vấn.</p></div>
@@ -95,6 +109,24 @@
         <article class="type-card"><img src="https://viethoangub9889-ux.github.io/primabay-halong/img/canmau/2pn-1.webp" alt="Không gian căn hộ hai phòng ngủ" loading="lazy"><div class="type-body"><small>03 · Cho gia đình</small><h3>2 phòng ngủ</h3><p>Phân chia không gian riêng tư, đáp ứng nhu cầu của gia đình nhỏ.</p></div></article>
         <article class="type-card"><img src="https://viethoangub9889-ux.github.io/primabay-halong/img/canmau/3pn-1.webp" alt="Không gian căn hộ ba phòng ngủ" loading="lazy"><div class="type-body"><small>04 · Sống rộng rãi</small><h3>3 phòng ngủ</h3><p>Không gian rộng hơn cho gia đình nhiều thành viên hoặc kỳ nghỉ dài ngày.</p></div></article>
       </div>
+    </div>
+  </section>
+
+
+  <section class="section" id="quycan">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">Danh sách căn tham khảo</div><h2>Quỹ căn Prima Bay – tra cứu theo nhu cầu.</h2><p>Tìm theo mã căn, tòa, tầng, loại căn và hướng nhìn. Có thể lọc nhanh danh sách để chọn những căn phù hợp trước khi trao đổi.</p></div>
+      <div class="inventory-summary" id="inventorySummary"><span><b>—</b>Tổng số căn trong dữ liệu</span></div>
+      <div class="inventory-tools">
+        <input id="unitSearch" type="search" placeholder="Tìm mã căn, ví dụ M1-06-01…" aria-label="Tìm mã căn">
+        <select id="towerFilter" aria-label="Lọc tòa"><option value="">Tất cả tòa</option><option value="P">Tòa P</option><option value="M">Tòa M</option></select>
+        <select id="typeFilter" aria-label="Lọc loại căn"><option value="">Tất cả loại căn</option><option value="Studio">Studio</option><option value="Studio+">Studio+</option><option value="2PN">2 phòng ngủ</option><option value="3PN">3 phòng ngủ</option></select>
+        <select id="viewFilter" aria-label="Lọc hướng nhìn"><option value="">Tất cả hướng nhìn</option><option value="Biển & bến du thuyền">Biển & bến du thuyền</option><option value="Hồ nhạc nước">Hồ nhạc nước</option><option value="Nội khu">Nội khu</option><option value="Hoàng Quốc Việt">Hoàng Quốc Việt</option><option value="QL18 chéo biển">QL18 chéo biển</option></select>
+      </div>
+      <div class="inventory-wrap"><table class="inventory-table"><thead><tr><th>Mã căn</th><th>Tòa</th><th>Tầng</th><th>Loại căn</th><th>Diện tích</th><th>Hướng nhìn</th><th>Giá niêm yết</th></tr></thead><tbody id="inventoryRows"><tr><td colspan="7" class="inventory-empty">Đang tải dữ liệu quỹ căn…</td></tr></tbody></table></div>
+      <div class="inventory-foot"><small id="inventoryCount">Đang tải dữ liệu…</small><div><button id="prevUnits" type="button" disabled>← Trước</button> <button id="nextUnits" type="button" disabled>Tiếp →</button></div></div>
+      <div class="inventory-disclaimer">Lưu ý: Dữ liệu nguồn được cập nhật ngày 01/12/2026 và thể hiện mã căn, diện tích, hướng nhìn cùng giá niêm yết tham khảo (đã gồm VAT, trước chiết khấu). Danh sách này không xác nhận tình trạng còn hàng theo thời gian thực. Vui lòng liên hệ Đào Quang Trung để kiểm tra căn còn trống, giá và chính sách tại thời điểm giao dịch.</div>
+      <div style="margin-top:22px"><a class="btn btn-dark" href="https://zalo.me/0976982240" target="_blank" rel="noopener">NHỜ TRUNG KIỂM TRA CĂN CÒN HÀNG</a></div>
     </div>
   </section>
 
@@ -134,6 +166,26 @@
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh lớn"><button type="button" id="closeLightbox" aria-label="Đóng">×</button><img id="lightboxImage" alt="Ảnh dự án Prima Bay"></div>
 
 <script>
+
+  const tourFrame=document.getElementById('tourFrame');
+  const tourIframe=document.createElement('iframe');
+  tourIframe.src='https://primabay360-viewer.vercel.app/';
+  tourIframe.title='Tham quan Prima Bay 360 độ';
+  tourIframe.allow='fullscreen; accelerometer; gyroscope; autoplay';
+  tourIframe.allowFullscreen=true;
+  tourFrame.appendChild(tourIframe);
+
+  const fmtMoney=n=>new Intl.NumberFormat('vi-VN').format(n)+' đ';
+  const fmtArea=n=>Number(n).toLocaleString('vi-VN',{maximumFractionDigits:2})+' m²';
+  const typeName={Studio:'Studio','Studio+':'Studio+','2PN':'2 phòng ngủ','3PN':'3 phòng ngủ'};
+  const perPage=40;let unitPage=0,allUnits=[];
+  const unitEls={search:document.getElementById('unitSearch'),tower:document.getElementById('towerFilter'),type:document.getElementById('typeFilter'),view:document.getElementById('viewFilter'),rows:document.getElementById('inventoryRows'),count:document.getElementById('inventoryCount'),summary:document.getElementById('inventorySummary'),prev:document.getElementById('prevUnits'),next:document.getElementById('nextUnits')};
+  const filteredUnits=()=>allUnits.filter(u=>(!unitEls.search.value||u.c.toLowerCase().includes(unitEls.search.value.trim().toLowerCase()))&&(!unitEls.tower.value||u.t===unitEls.tower.value)&&(!unitEls.type.value||u.k===unitEls.type.value)&&(!unitEls.view.value||u.v===unitEls.view.value));
+  const renderUnits=()=>{const list=filteredUnits(),pages=Math.max(1,Math.ceil(list.length/perPage));unitPage=Math.min(unitPage,pages-1);const slice=list.slice(unitPage*perPage,(unitPage+1)*perPage);unitEls.rows.innerHTML=slice.length?slice.map(u=>'<tr><td><strong>'+u.c+'</strong></td><td>'+u.t+'</td><td>'+u.f+'</td><td>'+typeName[u.k]+'</td><td>'+fmtArea(u.a)+'</td><td>'+u.v+'</td><td class="price-cell">'+fmtMoney(u.p)+'</td></tr>').join(''):'<tr><td colspan="7" class="inventory-empty">Không tìm thấy căn phù hợp với bộ lọc.</td></tr>';unitEls.count.textContent=list.length+' căn phù hợp · Trang '+(unitPage+1)+'/'+pages+' · Hiển thị '+slice.length+' căn';unitEls.prev.disabled=unitPage===0;unitEls.next.disabled=unitPage>=pages-1;};
+  fetch('./data/units.json').then(r=>{if(!r.ok)throw new Error('Không tải được dữ liệu');return r.json()}).then(db=>{allUnits=db.units||[];const counts=allUnits.reduce((a,u)=>(a[u.k]=(a[u.k]||0)+1,a),{});unitEls.summary.innerHTML='<span><b>'+allUnits.length.toLocaleString('vi-VN')+'</b>Mã căn trong dữ liệu</span><span><b>'+(counts.Studio||0)+'</b>Studio</span><span><b>'+(counts['Studio+']||0)+'</b>Studio+</span><span><b>'+(counts['2PN']||0)+'</b>2 phòng ngủ</span><span><b>'+(counts['3PN']||0)+'</b>3 phòng ngủ</span>';renderUnits()}).catch(()=>{unitEls.rows.innerHTML='<tr><td colspan="7" class="inventory-empty">Chưa tải được dữ liệu. Vui lòng tải lại trang hoặc liên hệ Trung để nhận bảng hàng.</td></tr>';unitEls.count.textContent='Không tải được dữ liệu quỹ căn.'});
+  [unitEls.search,unitEls.tower,unitEls.type,unitEls.view].forEach(el=>el.addEventListener(el===unitEls.search?'input':'change',()=>{unitPage=0;renderUnits()}));
+  unitEls.prev.addEventListener('click',()=>{unitPage--;renderUnits()});unitEls.next.addEventListener('click',()=>{unitPage++;renderUnits()});
+
   const topbar=document.getElementById('topbar');
   const menu=document.getElementById('menu');
   const links=document.getElementById('navlinks');
