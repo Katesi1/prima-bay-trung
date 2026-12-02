@@ -63,6 +63,7 @@
     .inventory-disclaimer{padding:16px 18px;background:#f6f3eb;border-left:3px solid #c9ad78;margin-top:18px;line-height:1.7}
     .inventory-empty{padding:34px!important;text-align:center;color:var(--muted)}
     .inventory-table tbody tr[data-unit-code]{cursor:pointer}
+    .inventory-click-note{font-size:11px;color:#7c877f;margin:0 0 10px 2px}
     .inventory-table tbody tr[data-unit-code]:focus-visible{outline:2px solid #b69a68;outline-offset:-2px}
     .unit-open-hint{display:inline-flex;align-items:center;gap:6px;color:#987743;font-size:10px;font-weight:700;white-space:nowrap}
     .unit-dialog{width:min(980px,calc(100% - 28px));max-width:980px;max-height:min(90vh,900px);padding:0;border:0;border-radius:10px;background:#fbfaf6;color:var(--ink);box-shadow:0 28px 90px #061c1c66;overflow:auto}
@@ -197,6 +198,7 @@
           <div class="filter-field"><label for="priceFilter">Khoảng giá</label><select id="priceFilter" aria-label="Lọc khoảng giá"><option value="">Tất cả mức giá</option><option value="0-2000000000">Dưới 2 tỷ</option><option value="2000000000-3000000000">2 – 3 tỷ</option><option value="3000000000-5000000000">3 – 5 tỷ</option><option value="5000000000-7000000000">5 – 7 tỷ</option><option value="7000000000-999999999999">Trên 7 tỷ</option></select></div>
         </div>
         <div class="inventory-actions"><div class="inventory-active" id="inventoryActive">Đang hiển thị <b>tất cả căn</b></div><button class="inventory-reset" id="resetUnits" type="button">↺ Xóa bộ lọc</button></div>
+        <p class="inventory-click-note">↗ Chọn vào bất kỳ dòng căn hộ nào để mở hồ sơ chi tiết và xem vị trí trên mặt bằng tầng.</p>
         <div class="inventory-wrap"><table class="inventory-table"><thead><tr><th>Mã căn</th><th>Tòa</th><th>Tầng</th><th>Loại căn</th><th>Diện tích</th><th>Hướng nhìn</th><th>Giá niêm yết</th></tr></thead><tbody id="inventoryRows"><tr><td colspan="7" class="inventory-empty">Đang tải dữ liệu quỹ căn…</td></tr></tbody></table></div>
         <div class="inventory-foot"><small id="inventoryCount">Đang tải dữ liệu…</small><div><button id="prevUnits" type="button" disabled>← Trang trước</button> <button id="nextUnits" type="button" disabled>Trang sau →</button></div></div>
         <div class="inventory-disclaimer">Thông tin được tổng hợp từ dữ liệu nguồn cập nhật ngày 01/12/2026. Giá niêm yết tham khảo đã gồm VAT và chưa trừ chiết khấu. Đây không phải bảng xác nhận căn còn hàng theo thời gian thực; tình trạng căn, giá và chính sách cần được kiểm tra lại trước khi giao dịch.</div>
